@@ -2,11 +2,11 @@
   <div class="quote__grid">
     <label class="field field--wide">
       <span>Adresse de départ</span>
-      <input name="depart" type="text" autocomplete="street-address" placeholder="Ex. : gare de Lagny-Thorigny" required>
+      <input name="depart" data-label="Départ" type="text" autocomplete="street-address" placeholder="Ex. : gare de Lagny-Thorigny" required>
     </label>
     <label class="field field--wide">
       <span>Adresse d'arrivée</span>
-      <input name="arrivee" type="text" placeholder="Ex. : Paris, gare de Lyon" required>
+      <input name="arrivee" data-label="Arrivée" type="text" placeholder="Ex. : Paris, gare de Lyon" required>
     </label>
     <label class="field">
       <span>Date</span>
@@ -31,15 +31,15 @@
     </label>
     <label class="field">
       <span>Votre prénom</span>
-      <input name="nom" type="text" autocomplete="given-name" required>
+      <input name="nom" data-label="Nom" type="text" autocomplete="given-name" required>
     </label>
     <label class="field">
       <span>Votre téléphone</span>
-      <input name="tel" type="tel" autocomplete="tel" inputmode="tel" required>
+      <input name="tel" data-label="Téléphone" type="tel" autocomplete="tel" inputmode="tel" required>
     </label>
     <label class="field field--wide" data-optional>
       <span>Précisions (bagages, siège enfant, aller-retour...)</span>
-      <textarea name="message" rows="3"></textarea>
+      <textarea name="message" data-label="Précisions" rows="3"></textarea>
     </label>
   </div>
   <p class="quote__error" role="alert" hidden>Merci de remplir les champs : départ, arrivée, date, heure, prénom et téléphone.</p>

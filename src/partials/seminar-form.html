@@ -1,0 +1,53 @@
+<form class="quote" data-quote-form data-intro="Bonjour, je souhaite un devis OneCab pour un séminaire :" data-subject="Demande de devis séminaire OneCab" novalidate>
+  <div class="quote__grid">
+    <label class="field">
+      <span>Entreprise</span>
+      <input name="entreprise" type="text" autocomplete="organization" required>
+    </label>
+    <label class="field">
+      <span>Votre nom</span>
+      <input name="nom" data-label="Contact" type="text" autocomplete="name" required>
+    </label>
+    <label class="field">
+      <span>Téléphone</span>
+      <input name="tel" type="tel" autocomplete="tel" inputmode="tel" required>
+    </label>
+    <label class="field">
+      <span>Nombre de participants</span>
+      <input name="participants" data-label="Participants" type="number" min="1" inputmode="numeric" required>
+    </label>
+    <label class="field">
+      <span>Premier jour</span>
+      <input name="debut" data-label="Du" type="date" required>
+    </label>
+    <label class="field">
+      <span>Dernier jour</span>
+      <input name="fin" data-label="Au" type="date">
+    </label>
+    <label class="field field--wide">
+      <span>Lieu du séminaire</span>
+      <input name="lieu" type="text" placeholder="Ex. : hôtel à Disneyland Paris, Cité Descartes..." required>
+    </label>
+    <label class="field field--wide">
+      <span>Arrivée des participants</span>
+      <input name="arrivees" data-label="Arrivées" type="text" placeholder="Ex. : gare de Chessy à 9 h, Roissy-CDG, siège à Paris...">
+    </label>
+    <fieldset class="field field--wide checks" data-group-label="Prestations">
+      <legend>Prestations souhaitées</legend>
+      <label><input type="checkbox" name="prestations" value="Transferts gare ou aéroport"> Transferts gare ou aéroport</label>
+      <label><input type="checkbox" name="prestations" value="Navettes hôtel - lieu du séminaire"> Navettes hôtel ⇄ lieu du séminaire</label>
+      <label><input type="checkbox" name="prestations" value="Chauffeur à disposition"> Chauffeur à disposition</label>
+      <label><input type="checkbox" name="prestations" value="Retours de soirée"> Retours de soirée</label>
+    </fieldset>
+    <label class="field field--wide" data-optional>
+      <span>Programme ou précisions</span>
+      <textarea name="message" data-label="Précisions" rows="3" placeholder="Horaires, nombre de bagages, besoins particuliers..."></textarea>
+    </label>
+  </div>
+  <p class="quote__error" role="alert" hidden>Merci de remplir : entreprise, nom, téléphone, participants, premier jour et lieu du séminaire.</p>
+  <div class="btn-row">
+    <button class="btn btn--wa btn--lg" type="submit" name="via" value="whatsapp">{{> icon-whatsapp}} Envoyer par WhatsApp</button>
+    <button class="btn btn--ghost btn--lg" type="submit" name="via" value="email">Envoyer par e-mail</button>
+  </div>
+  <p class="quote__note">Devis gratuit et sans engagement.</p>
+</form>

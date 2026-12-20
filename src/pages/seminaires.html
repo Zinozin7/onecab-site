@@ -1,0 +1,155 @@
+<!--page {
+  "path": "/seminaires/",
+  "title": "Transport séminaire Île-de-France et Disneyland Paris | OneCab",
+  "description": "Navettes et transferts avec chauffeur pour vos séminaires partout en Île-de-France et dans toute la France : Disneyland Paris, Paris, Marne-la-Vallée, aéroports. Devis gratuit.",
+  "nav": "seminaires"
+} -->
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div>
+      <p class="hero__kicker">Entreprises · Séminaires · Conventions</p>
+      <h1 class="hero__frame">Transport de séminaires en Île-de-France</h1>
+      <p class="hero__lead">Paris, Disneyland Paris, Marne-la-Vallée, aéroports... et partout en France : nous organisons les déplacements de vos équipes, de l'arrivée au dernier retour. Un seul interlocuteur, du devis au dernier trajet.</p>
+      <ul class="badges">
+        <li>Basés à Lagny-sur-Marne</li>
+        <li>24h/24, 7j/7</li>
+        <li>Devis gratuit</li>
+        <li>Facture entreprise</li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn btn--call btn--lg" href="tel:{{phoneE164}}" data-track="call">Appeler le {{phoneDisplay}}</a>
+        <a class="btn btn--wa btn--lg" href="{{whatsappUrl}}?text=Bonjour%2C%20je%20pr%C3%A9pare%20un%20s%C3%A9minaire%20et%20je%20souhaite%20un%20devis." data-track="whatsapp" target="_blank" rel="noopener">{{> icon-whatsapp}} WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero__form card">
+      <h2 class="h3">Devis séminaire gratuit</h2>
+      {{> seminar-form}}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Ce que nous prenons en charge</h2>
+    <p class="section__lead">Vous gérez le programme, nous gérons les trajets. Chaque prestation est calée sur votre planning.</p>
+    <div class="cards cards--4">
+      <div class="feature usecase">
+        <h3>Arrivées et départs</h3>
+        <p>Accueil de vos participants à la gare de Marne-la-Vallée Chessy, à Roissy-CDG, à Orly ou dans une gare parisienne, puis dépôt à l'hôtel ou sur le lieu du séminaire.</p>
+      </div>
+      <div class="feature usecase">
+        <h3>Navettes hôtel ⇄ séminaire</h3>
+        <p>Allers-retours entre l'hébergement et le lieu de réunion, aux horaires que vous fixez, sur une ou plusieurs journées.</p>
+      </div>
+      <div class="feature usecase">
+        <h3>Chauffeur à disposition</h3>
+        <p>Un chauffeur réservé pour vos dirigeants, intervenants ou invités, pendant une demi-journée, une journée ou toute la durée du séminaire.</p>
+      </div>
+      <div class="feature usecase">
+        <h3>Retours de soirée</h3>
+        <p>Après le dîner ou la soirée d'entreprise, vos collaborateurs rentrent en toute sécurité, à l'hôtel ou à domicile.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="wrap">
+    <h2>Le bon véhicule selon votre groupe</h2>
+    <div class="cards cards--3">
+      <article class="card size-card">
+        <img class="car" src="/assets/img/voiture-business.webp" alt="Véhicule de la gamme Business" width="506" height="305" loading="lazy" decoding="async">
+        <p class="size-card__count">1 à {{vehicles.businessSeats}} personnes</p>
+        <h3>Business</h3>
+        <p>Pour un dirigeant, un intervenant ou un client : confort, discrétion et ponctualité.</p>
+      </article>
+      <article class="card size-card range--featured">
+        <img class="car" src="/assets/img/voiture-van.webp" alt="Véhicule de la gamme Van" width="600" height="360" loading="lazy" decoding="async">
+        <p class="size-card__count">Jusqu'à {{vehicles.vanSeats}} personnes</p>
+        <h3>Van</h3>
+        <p>Pour un comité de direction ou une petite équipe, avec la place pour les bagages.</p>
+      </article>
+      <article class="card size-card">
+        <p class="size-card__count">Groupe plus nombreux</p>
+        <h3>Sur devis</h3>
+        <p>Indiquez votre effectif et votre programme : nous vous proposons une organisation adaptée à votre groupe.</p>
+        <p><a class="link-arrow" href="#devis-seminaire">Demander un devis</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Comment ça se passe ?</h2>
+    <ol class="steps">
+      <li><strong>Votre brief</strong> : nombre de participants, dates, lieux et horaires. Un message WhatsApp ou un appel suffit.</li>
+      <li><strong>Notre proposition</strong> : véhicules, horaires et devis, envoyés par écrit avant toute réservation.</li>
+      <li><strong>Le jour J</strong> : un seul interlocuteur joignable à tout moment, puis une facture au nom de votre entreprise.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="wrap two-col">
+    <div class="prose">
+      <h2>Partout en Île-de-France, et dans toute la France</h2>
+      <p>Nous nous déplaçons partout : dans Paris, dans toute l'Île-de-France, et jusqu'à votre lieu de séminaire en province. Basés à Lagny-sur-Marne, nous sommes aussi à quelques minutes des grands sites de l'est parisien.</p>
+      <ul class="ticks places">
+        <li>Paris et ses gares</li>
+        <li>La Défense et l'ouest parisien</li>
+        <li>Versailles et les Yvelines</li>
+        <li>Disneyland Paris et ses hôtels</li>
+        <li>Gare de Marne-la-Vallée Chessy</li>
+        <li>Marne-la-Vallée et Val d'Europe</li>
+        <li>Fontainebleau et le sud du 77</li>
+        <li>Meaux et le nord du 77</li>
+        <li>Aéroports Roissy-CDG et Orly</li>
+        <li>Toute la France, sur demande</li>
+      </ul>
+    </div>
+    <aside class="card">
+      <h3>Nos engagements</h3>
+      <ul class="ticks">
+        <li>Un seul interlocuteur, du devis au dernier trajet</li>
+        <li>Chauffeurs professionnels, ponctuels et discrets</li>
+        <li>Facture au nom de votre entreprise</li>
+        <li>Disponibles 24h/24 et 7j/7</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section class="section" id="devis-seminaire">
+  <div class="wrap two-col two-col--form">
+    <div class="card">
+      <h2 class="h3">Décrivez votre séminaire</h2>
+      {{> seminar-form}}
+    </div>
+    <div class="faq">
+      <h2>Questions fréquentes</h2>
+      <details class="faq__item">
+        <summary>Combien de temps à l'avance faut-il réserver ?</summary>
+        <p>Le plus tôt possible, surtout pour les dates très demandées autour de Disneyland Paris. Pour un besoin de dernière minute, appelez-nous : nous faisons le maximum.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Que se passe-t-il si un train ou un vol est en retard ?</summary>
+        <p>Indiquez-nous les numéros de train ou de vol : nous adaptons l'heure de prise en charge à l'arrivée réelle de vos participants.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Vous déplacez-vous en dehors de l'Île-de-France ?</summary>
+        <p>Oui, partout en France : transfert de vos équipes jusqu'à un séminaire en province, ou chauffeur à disposition sur place. Indiquez le lieu et les dates dans votre demande de devis.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Pouvez-vous transporter plus de {{vehicles.vanSeats}} personnes ?</summary>
+        <p>Indiquez votre effectif dans la demande de devis : nous vous proposons une organisation adaptée à la taille de votre groupe.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Recevrons-nous une facture ?</summary>
+        <p>Oui, une facture au nom de votre entreprise, avec le détail des prestations.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+{{> cta}}

@@ -76,7 +76,8 @@
   var logo = document.querySelector('a.logo');
   var home = logo ? logo.getAttribute('href') : '/';
   var merciUrl = home.replace(/\/?$/, '/') + 'merci/';
-  var waNumber = (document.querySelector('a[href^="https://wa.me/"]') || {}).href || '';
+  // numéro WhatsApp sans message déjà rempli (certains liens en ont un)
+  var waNumber = ((document.querySelector('a[href^="https://wa.me/"]') || {}).href || '').split('?')[0];
   var mailLink = document.querySelector('a[href^="mailto:"]');
   var email = mailLink ? mailLink.getAttribute('href').replace(/^mailto:/, '') : '';
 
@@ -90,48 +91,60 @@
     return p.length === 3 ? p[2] + '/' + p[1] + '/' + p[0] : iso;
   }
 
+  // Formulaires de devis : chaque champ porte data-label ; les champs « required » sont obligatoires.
+  // Le message est construit dans l'ordre des champs, puis ouvert dans WhatsApp ou la messagerie.
+  function fieldLabel(el) {
+    if (el.dataset.label) return el.dataset.label;
+    var l = el.closest('label');
+    var span = l && l.querySelector('span');
+    return span ? span.textContent.trim() : el.name;
+  }
+
   Array.prototype.forEach.call(document.querySelectorAll('[data-quote-form]'), function (form) {
-    var dateInput = form.querySelector('[name="date"]');
-    if (dateInput) dateInput.min = today();
+    Array.prototype.forEach.call(form.querySelectorAll('input[type="date"]'), function (d) { d.min = today(); });
     var error = form.querySelector('.quote__error');
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var via = (e.submitter && e.submitter.value) || 'whatsapp';
-      var required = ['depart', 'arrivee', 'date', 'heure', 'nom', 'tel'];
       var ok = true;
-      required.forEach(function (name) {
-        var input = form.elements[name];
+      Array.prototype.forEach.call(form.querySelectorAll('[required]'), function (input) {
         var bad = !input.value.trim();
-        input.closest('.field').classList.toggle('is-invalid', bad);
+        var field = input.closest('.field');
+        if (field) field.classList.toggle('is-invalid', bad);
         if (bad) ok = false;
       });
       error.hidden = ok;
       if (!ok) {
-        var first = form.querySelector('.is-invalid input');
+        var first = form.querySelector('.is-invalid input, .is-invalid select, .is-invalid textarea');
         if (first) first.focus();
         return;
       }
 
-      var f = form.elements;
-      var lines = [
-        'Bonjour, je souhaite un devis OneCab :',
-        'Départ : ' + f.depart.value.trim(),
-        'Arrivée : ' + f.arrivee.value.trim(),
-        'Date : ' + frDate(f.date.value) + ' à ' + f.heure.value,
-        'Passagers : ' + f.passagers.value,
-        'Gamme : ' + f.gamme.value,
-        'Nom : ' + f.nom.value.trim(),
-        'Téléphone : ' + f.tel.value.trim()
-      ];
-      if (f.message && f.message.value.trim()) lines.push('Précisions : ' + f.message.value.trim());
-      var text = lines.join('\n');
+      var lines = [form.dataset.intro || 'Bonjour, je souhaite un devis OneCab :'];
+      var groups = {};
+      Array.prototype.forEach.call(form.querySelectorAll('input, select, textarea'), function (el) {
+        if (!el.name || el.type === 'submit') return;
+        if (el.type === 'checkbox') {
+          if (!el.checked) return;
+          var g = el.closest('[data-group-label]');
+          var key = g ? g.dataset.groupLabel : el.name;
+          if (!groups[key]) { groups[key] = []; lines.push({ group: key }); }
+          groups[key].push(el.value);
+          return;
+        }
+        var v = el.value.trim();
+        if (!v) return;
+        if (el.type === 'date') v = frDate(v);
+        lines.push(fieldLabel(el) + ' : ' + v);
+      });
+      var text = lines.map(function (l) { return typeof l === 'string' ? l : l.group + ' : ' + groups[l.group].join(', '); }).join('\n');
 
       convert('form');
 
       if (via === 'email' && email) {
         window.location.href = 'mailto:' + email +
-          '?subject=' + encodeURIComponent('Demande de devis OneCab') +
+          '?subject=' + encodeURIComponent(form.dataset.subject || 'Demande de devis OneCab') +
           '&body=' + encodeURIComponent(text);
         setTimeout(function () { window.location.href = merciUrl; }, 900);
         return;
