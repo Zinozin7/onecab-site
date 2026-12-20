@@ -177,7 +177,8 @@ function copyDir(from, to) {
 
 fs.rmSync(OUT, { recursive: true, force: true });
 copyDir(path.join(SRC, 'assets'), path.join(OUT, 'assets'));
-copyDir(path.join(SRC, 'static'), OUT);
+// src/static (fichiers copiés tels quels à la racine) est facultatif : Git n'enregistre pas les dossiers vides.
+if (fs.existsSync(path.join(SRC, 'static'))) copyDir(path.join(SRC, 'static'), OUT);
 
 const built = [];
 
