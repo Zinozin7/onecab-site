@@ -72,6 +72,10 @@
   });
 
   /* ---------- formulaire de devis ---------- */
+  // adresse de la page Merci, sous-dossier compris (le logo pointe vers l'accueil)
+  var logo = document.querySelector('a.logo');
+  var home = logo ? logo.getAttribute('href') : '/';
+  var merciUrl = home.replace(/\/?$/, '/') + 'merci/';
   var waNumber = (document.querySelector('a[href^="https://wa.me/"]') || {}).href || '';
   var mailLink = document.querySelector('a[href^="mailto:"]');
   var email = mailLink ? mailLink.getAttribute('href').replace(/^mailto:/, '') : '';
@@ -129,7 +133,7 @@
         window.location.href = 'mailto:' + email +
           '?subject=' + encodeURIComponent('Demande de devis OneCab') +
           '&body=' + encodeURIComponent(text);
-        setTimeout(function () { window.location.href = '/merci/'; }, 900);
+        setTimeout(function () { window.location.href = merciUrl; }, 900);
         return;
       }
 
@@ -141,7 +145,7 @@
         // fenêtre bloquée : on ouvre WhatsApp dans l'onglet courant
         window.location.href = url;
       } else {
-        window.location.href = '/merci/';
+        window.location.href = merciUrl;
       }
     });
   });
