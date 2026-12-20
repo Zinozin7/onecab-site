@@ -106,14 +106,14 @@ const businessSchema = JSON.stringify({
   telephone: config.phoneE164,
   email: config.email,
   image: siteUrl + '/assets/og-image.png',
+  // Entreprise sans accueil du public, comme la fiche Google OneCab : ville seulement, pas de rue.
   address: {
     '@type': 'PostalAddress',
-    streetAddress: config.company.street,
-    postalCode: config.company.postalCode,
     addressLocality: config.company.city,
+    addressRegion: 'Île-de-France',
     addressCountry: 'FR',
   },
-  areaServed: [{ '@type': 'AdministrativeArea', name: 'Île-de-France' }].concat(
+  areaServed: [{ '@type': 'Country', name: 'France' }, { '@type': 'AdministrativeArea', name: 'Île-de-France' }].concat(
     zones.map((z) => ({ '@type': 'City', name: z.name }))
   ),
   openingHoursSpecification: {
