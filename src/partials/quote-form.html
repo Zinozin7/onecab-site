@@ -1,0 +1,51 @@
+<form class="quote" data-quote-form novalidate>
+  <div class="quote__grid">
+    <label class="field field--wide">
+      <span>Adresse de départ</span>
+      <input name="depart" type="text" autocomplete="street-address" placeholder="Ex. : gare de Lagny-Thorigny" required>
+    </label>
+    <label class="field field--wide">
+      <span>Adresse d'arrivée</span>
+      <input name="arrivee" type="text" placeholder="Ex. : Paris, gare de Lyon" required>
+    </label>
+    <label class="field">
+      <span>Date</span>
+      <input name="date" type="date" required>
+    </label>
+    <label class="field">
+      <span>Heure</span>
+      <input name="heure" type="time" required>
+    </label>
+    <label class="field">
+      <span>Passagers</span>
+      <select name="passagers">
+        <option>1</option><option>2</option><option>3</option><option>4</option>
+        <option>5</option><option>6</option><option>7</option><option>Plus de 7</option>
+      </select>
+    </label>
+    <label class="field">
+      <span>Gamme</span>
+      <select name="gamme">
+        <option>Eco</option><option>Business</option><option>Van</option><option>Je ne sais pas</option>
+      </select>
+    </label>
+    <label class="field">
+      <span>Votre prénom</span>
+      <input name="nom" type="text" autocomplete="given-name" required>
+    </label>
+    <label class="field">
+      <span>Votre téléphone</span>
+      <input name="tel" type="tel" autocomplete="tel" inputmode="tel" required>
+    </label>
+    <label class="field field--wide" data-optional>
+      <span>Précisions (bagages, siège enfant, aller-retour...)</span>
+      <textarea name="message" rows="3"></textarea>
+    </label>
+  </div>
+  <p class="quote__error" role="alert" hidden>Merci de remplir les champs : départ, arrivée, date, heure, prénom et téléphone.</p>
+  <div class="btn-row">
+    <button class="btn btn--wa btn--lg" type="submit" name="via" value="whatsapp">{{> icon-whatsapp}} Envoyer ma demande par WhatsApp</button>
+    <button class="btn btn--ghost btn--lg" type="submit" name="via" value="email">Envoyer par e-mail</button>
+  </div>
+  <p class="quote__note">Devis gratuit et sans engagement. Nous vous répondons rapidement avec le prix de la course.</p>
+</form>

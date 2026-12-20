@@ -1,0 +1,55 @@
+<section class="hero hero--compact">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Accueil</a> › <a href="/zones/">Zones</a> › <span>{{zone.name}}</span></nav>
+    <h1>{{zone.h1}}</h1>
+    <p class="hero__lead">{{zone.lead}}</p>
+    <ul class="badges">
+      <li>24h/24, 7j/7</li>
+      <li>Prix annoncé avant la course</li>
+      <li>Devis gratuit</li>
+    </ul>
+    <div class="btn-row">
+      <a class="btn btn--call btn--lg" href="tel:{{phoneE164}}" data-track="call">Appeler le {{phoneDisplay}}</a>
+      <a class="btn btn--wa btn--lg" href="{{whatsappUrl}}" data-track="whatsapp" target="_blank" rel="noopener">{{> icon-whatsapp}} WhatsApp</a>
+      <a class="btn btn--ghost-light btn--lg" href="/devis/">Devis gratuit</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap two-col">
+    <div class="prose">
+      <h2>Votre chauffeur privé, {{zone.name}}</h2>
+      <p>{{zone.body}}</p>
+      <h3>Communes desservies</h3>
+      <ul class="chips">
+          {{zone.communesHtml}}
+      </ul>
+    </div>
+    <aside class="card">
+      <h3>Trajets fréquents</h3>
+      <ul class="ticks">
+          {{zone.placesHtml}}
+      </ul>
+      <p class="muted">Un autre trajet ? Dites-nous simplement où vous allez.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="wrap">
+    <h2>Demandez votre devis gratuit</h2>
+    <p class="section__lead">Indiquez votre trajet : nous vous répondons avec le prix de la course.</p>
+    {{> quote-form}}
+  </div>
+</section>
+
+{{> ranges}}
+
+<section class="section">
+  <div class="wrap">
+    <p class="muted">Autres zones : {{zone.otherZones}}</p>
+  </div>
+</section>
+
+{{> cta}}

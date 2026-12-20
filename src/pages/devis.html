@@ -1,0 +1,36 @@
+<!--page {
+  "path": "/devis/",
+  "title": "Devis gratuit chauffeur VTC | OneCab",
+  "description": "Demandez votre devis gratuit pour un trajet avec chauffeur VTC depuis Lagny-sur-Marne, la Seine-et-Marne ou Paris. Réponse rapide, prix annoncé avant la course.",
+  "nav": "devis"
+} -->
+<section class="hero hero--compact">
+  <div class="wrap">
+    <h1>Devis gratuit</h1>
+    <p class="hero__lead">Décrivez votre trajet : nous vous répondons rapidement avec le prix de la course. Sans engagement.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap two-col two-col--form">
+    <div class="card">
+      {{> quote-form}}
+    </div>
+    <aside class="stack">
+      <div class="card">
+        <h2 class="h3">Pressé ?</h2>
+        <p>Pour un départ immédiat, le plus simple est de nous appeler.</p>
+        <p><a class="btn btn--call" href="tel:{{phoneE164}}" data-track="call">{{phoneDisplay}}</a></p>
+      </div>
+      <div class="card">
+        <h2 class="h3">Ce qui est inclus</h2>
+        <ul class="ticks">
+          <li>Prix annoncé avant la course</li>
+          <li>Prise en charge à l'adresse de votre choix</li>
+          <li>Chauffeur professionnel</li>
+          <li>Facture sur demande</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>

@@ -1,0 +1,87 @@
+<!--page {
+  "path": "/",
+  "title": "Chauffeur VTC à Lagny-sur-Marne et en Île-de-France, 24h/24 | OneCab",
+  "description": "Chauffeur privé VTC basé à Lagny-sur-Marne : Marne-la-Vallée, Meaux, Paris et toute l'Île-de-France. Réservation immédiate ou à l'avance, 24h/24, prix annoncé avant la course.",
+  "faqSchema": true
+} -->
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div>
+      <p class="hero__kicker">Chauffeur privé VTC · Seine-et-Marne et Île-de-France</p>
+      <h1>Votre chauffeur VTC à Lagny-sur-Marne, 24h/24 et 7j/7</h1>
+      <p class="hero__lead">Réservation immédiate ou à l'avance pour tous vos trajets : gares, rendez-vous, sorties, Paris. Le prix vous est annoncé avant la course.</p>
+      <ul class="badges">
+        <li>Disponible jour et nuit</li>
+        <li>Prix annoncé à l'avance</li>
+        <li>Devis gratuit</li>
+        <li>Chauffeurs professionnels</li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn btn--call btn--lg" href="tel:{{phoneE164}}" data-track="call">Appeler le {{phoneDisplay}}</a>
+        <a class="btn btn--wa btn--lg" href="{{whatsappUrl}}" data-track="whatsapp" target="_blank" rel="noopener">{{> icon-whatsapp}} WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero__form card">
+      <h2 class="h3">Devis gratuit en 1 minute</h2>
+      {{> quote-form}}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Pourquoi choisir OneCab ?</h2>
+    <div class="cards cards--4">
+      <div class="feature">
+        <h3>24h/24, 7j/7</h3>
+        <p>Tôt le matin, tard le soir, le week-end ou un jour férié : un chauffeur est disponible.</p>
+      </div>
+      <div class="feature">
+        <h3>Pas de surprise</h3>
+        <p>Le prix est fixé avec vous avant le départ, quel que soit l'état de la circulation.</p>
+      </div>
+      <div class="feature">
+        <h3>Basés à Lagny</h3>
+        <p>Nous connaissons la Seine-et-Marne : des chauffeurs proches de chez vous, rapidement sur place.</p>
+      </div>
+      <div class="feature">
+        <h3>Service soigné</h3>
+        <p>Chauffeurs courtois et ponctuels, véhicules propres et confortables.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{> ranges}}
+
+<section class="section section--alt">
+  <div class="wrap">
+    <h2>Comment ça marche ?</h2>
+    <ol class="steps">
+      <li><strong>Vous nous contactez</strong> par téléphone, WhatsApp ou avec le formulaire de devis.</li>
+      <li><strong>Nous vous annonçons le prix</strong> et confirmons l'heure de prise en charge.</li>
+      <li><strong>Votre chauffeur vient vous chercher</strong> à l'adresse convenue et vous conduit à destination.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="zones">
+  <div class="wrap">
+    <h2>Où intervenons-nous ?</h2>
+    <p class="section__lead">Depuis Lagny-sur-Marne, nous couvrons la Seine-et-Marne, Paris et toute l'Île-de-France.</p>
+    <div class="zone-grid">
+      {{zonesCards}}
+    </div>
+  </div>
+</section>
+
+{{> reviews}}
+
+<section class="section">
+  <div class="wrap faq">
+    <h2>Questions fréquentes</h2>
+      {{faqHtml}}
+  </div>
+</section>
+
+{{> cta}}

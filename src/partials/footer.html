@@ -1,0 +1,39 @@
+<footer class="site-footer">
+  <div class="wrap site-footer__grid">
+    <div>
+      <p class="site-footer__brand">{{brand}}</p>
+      <p>Chauffeur privé VTC basé à {{baseCity}}. Trajets en Seine-et-Marne, à Paris et dans toute l'Île-de-France, 24h/24 et 7j/7.</p>
+    </div>
+    <div>
+      <p class="site-footer__title">Contact</p>
+      <ul class="plain">
+        <li><a href="tel:{{phoneE164}}" data-track="call">{{phoneDisplay}}</a></li>
+        <li><a href="{{whatsappUrl}}" data-track="whatsapp" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="mailto:{{email}}">{{email}}</a></li>
+        <li>{{company.street}}, {{company.postalCode}} {{company.city}}</li>
+      </ul>
+    </div>
+    <div>
+      <p class="site-footer__title">Zones</p>
+      <ul class="plain">
+        <li><a href="/chauffeur-vtc-lagny-sur-marne/">Lagny-sur-Marne</a></li>
+        <li><a href="/chauffeur-vtc-marne-la-vallee/">Marne-la-Vallée</a></li>
+        <li><a href="/chauffeur-vtc-meaux/">Meaux</a></li>
+        <li><a href="/chauffeur-vtc-paris/">Paris et Île-de-France</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="site-footer__title">Informations</p>
+      <ul class="plain">
+        <li><a href="/vehicules/">Nos véhicules</a></li>
+        <li><a href="/devis/">Devis gratuit</a></li>
+        <li><a href="/mentions-legales/">Mentions légales</a></li>
+        <li><a href="/confidentialite/">Confidentialité et cookies</a></li>
+        <li><button type="button" class="linkbtn" data-consent-open>Gérer les cookies</button></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap site-footer__legal">
+    <p>© {{year}} {{brand}}, nom commercial de {{company.legalName}}, {{company.legalForm}} au capital de {{company.capital}}. SIRET {{company.siret}}.</p>
+  </div>
+</footer>

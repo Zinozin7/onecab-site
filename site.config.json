@@ -1,0 +1,43 @@
+{
+  "siteUrl": "https://VOTRE-DOMAINE.fr",
+
+  "brand": "OneCab",
+  "baseCity": "Lagny-sur-Marne",
+  "baseDepartment": "Seine-et-Marne (77)",
+
+  "phoneDisplay": "07 86 43 80 05",
+  "phoneE164": "+33786438005",
+  "whatsappNumber": "33786438005",
+  "email": "contact.balayo@gmail.com",
+
+  "company": {
+    "legalName": "Flow Digital Resell",
+    "legalForm": "SASU",
+    "capital": "2 200 €",
+    "siret": "953 791 860 00026",
+    "street": "28 Avenue de la Victoire",
+    "postalCode": "77400",
+    "city": "Lagny-sur-Marne",
+    "publicationDirector": "[À COMPLÉTER : nom du président de la SASU]"
+  },
+
+  "host": {
+    "name": "[À COMPLÉTER : nom de l'hébergeur]",
+    "address": "[À COMPLÉTER : adresse de l'hébergeur]",
+    "contact": "[À COMPLÉTER : site ou téléphone de l'hébergeur]"
+  },
+
+  "vehicles": {
+    "ecoSeats": "4",
+    "businessSeats": "4",
+    "vanSeats": "7"
+  },
+
+  "tracking": {
+    "googleAdsId": "",
+    "conversionCall": "",
+    "conversionWhatsapp": "",
+    "conversionForm": "",
+    "ga4Id": ""
+  }
+}
