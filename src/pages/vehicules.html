@@ -1,0 +1,66 @@
+<!--page {
+  "path": "/vehicules/",
+  "title": "Nos véhicules : Eco, Business et Van | OneCab",
+  "description": "Choisissez votre gamme de véhicule avec chauffeur : Eco pour le quotidien, Business pour le confort, Van jusqu'à 7 passagers. Devis gratuit, 24h/24.",
+  "nav": "vehicules"
+} -->
+<section class="hero hero--compact">
+  <div class="wrap">
+    <h1>Nos véhicules avec chauffeur</h1>
+    <p class="hero__lead">Trois gammes pour s'adapter à chaque trajet : seul, en famille, en groupe ou pour un rendez-vous professionnel.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap stack">
+    <article class="card range-detail">
+      <img class="car" src="/assets/img/voiture-eco.webp" alt="Véhicule de la gamme Eco" width="579" height="349" loading="lazy" decoding="async">
+      <div>
+        <p class="range__tag">Eco</p>
+        <h2>Le service économique</h2>
+        <p>Une berline confortable et bien entretenue, pour vos trajets du quotidien : gare, travail, courses, rendez-vous médicaux ou sorties.</p>
+      </div>
+      <ul class="ticks">
+        <li>Jusqu'à {{vehicles.ecoSeats}} passagers</li>
+        <li>Bagages courants</li>
+        <li>Le meilleur prix pour un trajet simple</li>
+      </ul>
+    </article>
+    <article class="card range-detail range--featured">
+      <img class="car" src="/assets/img/voiture-business.webp" alt="Véhicule de la gamme Business" width="506" height="305" loading="lazy" decoding="async">
+      <div>
+        <p class="range__tag">Business</p>
+        <h2>Le service confort</h2>
+        <p>Un véhicule haut de gamme et un service attentionné, pour vos déplacements professionnels, vos clients ou les occasions importantes.</p>
+      </div>
+      <ul class="ticks">
+        <li>Jusqu'à {{vehicles.businessSeats}} passagers</li>
+        <li>Confort et discrétion</li>
+        <li>Facture sur demande pour les professionnels</li>
+      </ul>
+    </article>
+    <article class="card range-detail">
+      <img class="car" src="/assets/img/voiture-van.webp" alt="Véhicule de la gamme Van" width="600" height="360" loading="lazy" decoding="async">
+      <div>
+        <p class="range__tag">Van</p>
+        <h2>Pour les groupes et les grands départs</h2>
+        <p>Un grand véhicule pour voyager ensemble : famille, amis, collègues, ou un départ en vacances avec beaucoup de valises.</p>
+      </div>
+      <ul class="ticks">
+        <li>Jusqu'à {{vehicles.vanSeats}} passagers</li>
+        <li>Grand volume pour les bagages</li>
+        <li>Un seul véhicule pour tout le groupe</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="wrap">
+    <h2>Quelle gamme choisir ?</h2>
+    <p class="section__lead">Dites-nous combien vous êtes et combien de bagages vous avez : nous vous conseillons le véhicule adapté et vous annonçons le prix.</p>
+    <p><a class="btn btn--primary btn--lg" href="/devis/">Demander un devis gratuit</a></p>
+  </div>
+</section>
+
+{{> cta}}

@@ -1,0 +1,40 @@
+<!--page {
+  "path": "/contact/",
+  "title": "Contact et réservation | OneCab, chauffeur VTC à Lagny-sur-Marne",
+  "description": "Réservez votre chauffeur VTC OneCab au 07 86 43 80 05, par WhatsApp ou par e-mail. Disponible 24h/24 et 7j/7 en Île-de-France.",
+  "nav": "contact"
+} -->
+<section class="hero hero--compact">
+  <div class="wrap">
+    <h1>Nous contacter</h1>
+    <p class="hero__lead">Réservations et questions, 24h/24 et 7j/7. Nous nous déplaçons dans toute l'Île-de-France.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap cards cards--3">
+    <a class="card contact-card" href="tel:{{phoneE164}}" data-track="call">
+      <span class="contact-card__label">Téléphone</span>
+      <span class="contact-card__value">{{phoneDisplay}}</span>
+      <span class="muted">Le plus rapide, à toute heure</span>
+    </a>
+    <a class="card contact-card" href="{{whatsappUrl}}" data-track="whatsapp" target="_blank" rel="noopener">
+      <span class="contact-card__label">WhatsApp</span>
+      <span class="contact-card__value">{{phoneDisplay}}</span>
+      <span class="muted">Envoyez votre trajet par message</span>
+    </a>
+    <a class="card contact-card" href="mailto:{{email}}">
+      <span class="contact-card__label">E-mail</span>
+      <span class="contact-card__value contact-card__value--small">{{email}}</span>
+      <span class="muted">Pour les demandes non urgentes</span>
+    </a>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="wrap">
+    <h2>Adresse</h2>
+    <p>{{brand}} · {{company.street}}, {{company.postalCode}} {{company.city}}</p>
+    <p class="muted">Nos chauffeurs viennent vous chercher à l'adresse de votre choix.</p>
+  </div>
+</section>

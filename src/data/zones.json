@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "chauffeur-vtc-lagny-sur-marne",
+    "name": "Lagny-sur-Marne",
+    "cardText": "Notre base : Thorigny, Pomponne, Saint-Thibault, Montévrain...",
+    "title": "Chauffeur VTC à Lagny-sur-Marne, 24h/24 | OneCab",
+    "description": "Chauffeur privé VTC à Lagny-sur-Marne et alentours (Thorigny, Pomponne, Montévrain). Réservation immédiate ou à l'avance, 24h/24 et 7j/7. Devis gratuit.",
+    "h1": "Chauffeur VTC à Lagny-sur-Marne",
+    "lead": "OneCab est basé à Lagny-sur-Marne. Nos chauffeurs sont donc déjà sur place pour vos trajets du quotidien, vos rendez-vous et vos départs en gare, de jour comme de nuit.",
+    "body": "Que vous partiez du centre-ville, des bords de Marne ou des communes voisines, nous venons vous chercher à l'adresse de votre choix. Vous indiquez votre trajet, nous vous annonçons le prix avant la course, et un chauffeur professionnel vous conduit à destination dans un véhicule propre et confortable. Pour un premier rendez-vous matinal ou un retour tard le soir, réservez à l'avance : votre chauffeur sera à l'heure.",
+    "communes": ["Lagny-sur-Marne", "Thorigny-sur-Marne", "Pomponne", "Saint-Thibault-des-Vignes", "Montévrain", "Chanteloup-en-Brie", "Conches-sur-Gondoire", "Gouvernes", "Dampmart", "Carnetin"],
+    "places": ["Gare de Lagny-Thorigny (ligne P)", "Gare de Marne-la-Vallée Chessy (TGV et RER A)", "Grand Hôpital de l'Est Francilien, site de Marne-la-Vallée (Jossigny)", "Base de loisirs de Jablines-Annet", "Paris et ses gares"]
+  },
+  {
+    "slug": "chauffeur-vtc-marne-la-vallee",
+    "name": "Marne-la-Vallée",
+    "cardText": "Torcy, Noisiel, Champs-sur-Marne, Bussy-Saint-Georges...",
+    "title": "Chauffeur VTC à Marne-la-Vallée (Torcy, Bussy, Noisiel) | OneCab",
+    "description": "Chauffeur privé VTC à Marne-la-Vallée : Torcy, Noisiel, Champs-sur-Marne, Bussy-Saint-Georges, Lognes. 24h/24 et 7j/7, prix annoncé avant la course.",
+    "h1": "Chauffeur VTC à Marne-la-Vallée",
+    "lead": "De Noisy-Champs à Bussy-Saint-Georges, OneCab couvre toute Marne-la-Vallée, à quelques minutes de notre base de Lagny-sur-Marne.",
+    "body": "Rendez-vous professionnel, trajet vers une gare RER, sortie au restaurant ou course vers Paris : nos chauffeurs connaissent bien les communes de Marne-la-Vallée et leurs quartiers d'affaires. Choisissez la gamme Eco pour un trajet simple, Business pour plus de confort ou Van si vous voyagez en groupe ou avec beaucoup de bagages. Le prix est fixé avec vous avant le départ.",
+    "communes": ["Torcy", "Noisiel", "Champs-sur-Marne", "Lognes", "Bussy-Saint-Georges", "Bussy-Saint-Martin", "Collégien", "Croissy-Beaubourg", "Émerainville", "Noisy-le-Grand"],
+    "places": ["Gares RER A de Torcy, Noisy-Champs et Bussy-Saint-Georges", "Cité Descartes (Champs-sur-Marne)", "Centre commercial Bay 2 (Collégien)", "Grand Hôpital de l'Est Francilien, site de Marne-la-Vallée (Jossigny)", "Quartiers d'affaires de Noisy-le-Grand"]
+  },
+  {
+    "slug": "chauffeur-vtc-meaux",
+    "name": "Meaux",
+    "cardText": "Meaux, Trilport, Villenoy, Nanteuil-lès-Meaux...",
+    "title": "Chauffeur VTC à Meaux et dans le Pays de Meaux | OneCab",
+    "description": "Chauffeur privé VTC à Meaux, Trilport, Villenoy et Nanteuil-lès-Meaux. Trajets vers Paris, les gares et l'hôpital, 24h/24 et 7j/7. Devis gratuit.",
+    "h1": "Chauffeur VTC à Meaux",
+    "lead": "Besoin d'un chauffeur à Meaux ou dans le Pays de Meaux ? OneCab intervient au nord de la Seine-et-Marne, depuis notre base de Lagny-sur-Marne.",
+    "body": "Nous assurons vos trajets vers la gare de Meaux, l'hôpital, les zones d'activités et bien sûr vers Paris ou les autres villes d'Île-de-France. Pour les déplacements matinaux, les retours de soirée ou les rendez-vous médicaux, réservez à l'avance et votre chauffeur vous attend à l'heure convenue. Le tarif vous est communiqué avant la course, sans surprise.",
+    "communes": ["Meaux", "Trilport", "Villenoy", "Nanteuil-lès-Meaux", "Mareuil-lès-Meaux", "Crégy-lès-Meaux", "Chauconin-Neufmontiers", "Poincy"],
+    "places": ["Gare de Meaux (ligne P)", "Grand Hôpital de l'Est Francilien, site de Meaux", "Musée de la Grande Guerre", "Centre-ville et cathédrale Saint-Étienne", "Paris et ses gares"]
+  },
+  {
+    "slug": "chauffeur-vtc-paris",
+    "name": "Paris et Île-de-France",
+    "cardText": "Paris, gares, quartiers d'affaires et toute la région",
+    "title": "Chauffeur VTC Paris et Île-de-France, 24h/24 | OneCab",
+    "description": "Chauffeur privé VTC pour vos trajets vers et dans Paris et toute l'Île-de-France : gares, La Défense, salons, rendez-vous. 24h/24 et 7j/7, devis gratuit.",
+    "h1": "Chauffeur VTC à Paris et en Île-de-France",
+    "lead": "Depuis la Seine-et-Marne ou à l'intérieur de Paris, OneCab vous conduit partout en Île-de-France, à toute heure.",
+    "body": "Départ en gare, rendez-vous d'affaires, salon professionnel, soirée ou retour à domicile : nous organisons vos trajets dans Paris comme entre Paris et la banlieue. Nos chauffeurs choisissent l'itinéraire le plus adapté selon la circulation. Vous connaissez le prix avant de partir et vous voyagez dans un véhicule confortable, en Eco, Business ou Van.",
+    "communes": ["Paris (tous arrondissements)", "Seine-Saint-Denis", "Val-de-Marne", "Hauts-de-Seine", "Seine-et-Marne", "Essonne", "Yvelines", "Val-d'Oise"],
+    "places": ["Gares de Lyon, de l'Est, du Nord et Montparnasse", "Quartier d'affaires de La Défense", "Paris Expo Porte de Versailles et Paris Nord Villepinte", "Hôpitaux et cliniques parisiens", "Aéroports de Roissy et d'Orly"]
+  }
+]
