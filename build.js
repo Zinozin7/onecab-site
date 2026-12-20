@@ -19,6 +19,13 @@ const config = readJson(path.join(ROOT, 'site.config.json'));
 const zones = readJson(path.join(SRC, 'data', 'zones.json'));
 const faq = readJson(path.join(SRC, 'data', 'faq.json'));
 const siteUrl = config.siteUrl.replace(/\/+$/, '');
+// Sous-dossier éventuel : "/onecab-site" sur zinozin7.github.io/onecab-site, "" avec un vrai domaine.
+const basePath = new URL(siteUrl).pathname.replace(/\/+$/, '');
+
+// Préfixe les liens internes (href="/...", src="/...") par le sous-dossier.
+function withBase(html) {
+  return basePath ? html.replace(/\b(href|src)="\/(?!\/)/g, `$1="${basePath}/`) : html;
+}
 
 function readJson(file) {
   return JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -181,7 +188,7 @@ for (const name of fs.readdirSync(path.join(SRC, 'pages')).sort()) {
   const { meta, body } = splitFrontMatter(fs.readFileSync(file, 'utf8'), file);
   const ctx = pageContext(meta);
   ctx.content = render(body, ctx, file);
-  const html = markNav(render('{{> layout}}', ctx, file), meta.nav);
+  const html = withBase(markNav(render('{{> layout}}', ctx, file), meta.nav));
   write(outFile(meta.path), html);
   built.push(meta);
 }
@@ -201,7 +208,7 @@ for (const z of zones) {
   });
   const where = 'zone ' + z.slug;
   ctx.content = render(zoneTpl, ctx, where);
-  write(outFile(meta.path), markNav(render('{{> layout}}', ctx, where), 'zones'));
+  write(outFile(meta.path), withBase(markNav(render('{{> layout}}', ctx, where), 'zones')));
   built.push(meta);
 }
 
@@ -220,7 +227,7 @@ write(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${siteU
 
 // Relevé des points à compléter, pour ne rien oublier avant la mise en ligne.
 const todo = [];
-if (siteUrl.includes('VOTRE-DOMAINE')) todo.push('siteUrl : nom de domaine pas encore renseigné');
+if (siteUrl.includes('VOTRE-DOMAINE') || siteUrl.includes('github.io')) todo.push('siteUrl : nom de domaine pas encore choisi (adresse GitHub provisoire : ' + siteUrl + ')');
 (function scan(obj, prefix) {
   for (const [k, v] of Object.entries(obj)) {
     const key = prefix ? prefix + '.' + k : k;

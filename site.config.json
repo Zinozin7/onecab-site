@@ -1,5 +1,5 @@
 {
-  "siteUrl": "https://VOTRE-DOMAINE.fr",
+  "siteUrl": "https://zinozin7.github.io/onecab-site",
 
   "brand": "OneCab",
   "baseCity": "Lagny-sur-Marne",
@@ -18,13 +18,13 @@
     "street": "28 Avenue de la Victoire",
     "postalCode": "77400",
     "city": "Lagny-sur-Marne",
-    "publicationDirector": "[À COMPLÉTER : nom du président de la SASU]"
+    "publicationDirector": "Ali Boudellal"
   },
 
   "host": {
-    "name": "[À COMPLÉTER : nom de l'hébergeur]",
-    "address": "[À COMPLÉTER : adresse de l'hébergeur]",
-    "contact": "[À COMPLÉTER : site ou téléphone de l'hébergeur]"
+    "name": "GitHub, Inc. (GitHub Pages)",
+    "address": "88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis",
+    "contact": "https://support.github.com"
   },
 
   "vehicles": {

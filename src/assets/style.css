@@ -1,12 +1,12 @@
 /* OneCab : feuille de style unique, mobile d'abord.
    Direction artistique reprise du Google Site : Playfair Display + Open Sans, anthracite, blanc, beige clair. */
-@font-face { font-family: "Playfair Display"; src: url("/assets/fonts/playfair-display-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Playfair Display"; src: url("/assets/fonts/playfair-display-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Playfair Display"; src: url("/assets/fonts/playfair-display-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Open Sans"; src: url("/assets/fonts/open-sans-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Open Sans"; src: url("/assets/fonts/open-sans-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Open Sans"; src: url("/assets/fonts/open-sans-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
-@font-face { font-family: "Open Sans"; src: url("/assets/fonts/open-sans-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Playfair Display"; src: url("fonts/playfair-display-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Playfair Display"; src: url("fonts/playfair-display-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Playfair Display"; src: url("fonts/playfair-display-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Open Sans"; src: url("fonts/open-sans-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Open Sans"; src: url("fonts/open-sans-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Open Sans"; src: url("fonts/open-sans-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Open Sans"; src: url("fonts/open-sans-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 
 :root {
   --navy: #2f2f31; /* anthracite de la DA OneCab */
@@ -105,7 +105,7 @@ ul.plain li { margin-bottom: 0.35em; }
 /* ---------- héros ---------- */
 /* photo du bandeau du Google Site, assombrie pour garder le texte lisible */
 .hero {
-  background: linear-gradient(rgba(36, 36, 38, 0.78), rgba(36, 36, 38, 0.86)), url("/assets/img/bandeau-mobile.webp") center / cover, var(--navy);
+  background: linear-gradient(rgba(36, 36, 38, 0.78), rgba(36, 36, 38, 0.86)), url("img/bandeau-mobile.webp") center / cover, var(--navy);
   color: #fff; padding: 40px 0 48px;
 }
 .hero h1 { color: #fff; }
@@ -118,7 +118,7 @@ ul.plain li { margin-bottom: 0.35em; }
 .hero__grid { display: grid; gap: 32px; align-items: start; }
 .hero__form { color: var(--ink); }
 @media (min-width: 980px) {
-  .hero { padding: 64px 0 72px; background-image: linear-gradient(rgba(36, 36, 38, 0.74), rgba(36, 36, 38, 0.84)), url("/assets/img/bandeau.webp"); }
+  .hero { padding: 64px 0 72px; background-image: linear-gradient(rgba(36, 36, 38, 0.74), rgba(36, 36, 38, 0.84)), url("img/bandeau.webp"); }
   .hero__grid { grid-template-columns: 1.05fr 1fr; gap: 48px; }
 }
 .badges { list-style: none; padding: 0; margin: 0 0 24px; display: flex; flex-wrap: wrap; gap: 8px; }
